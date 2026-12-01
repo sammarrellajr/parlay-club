@@ -913,8 +913,6 @@
       "id": "2026-11-28-cfb",
       "date": "2026-11-28",
       "league": "cfb",
-      "label": "Sat 11/28 College",
-      "odds": "+2183",
       "picks": {
         "Drew": {
           "result": "L",
@@ -935,6 +933,38 @@
         "Tyler": {
           "result": "W",
           "pick": "Boise/Colorado State Over 74.5"
+        }
+      },
+      "odds": "+2183",
+      "payout": 0,
+      "label": "Sat 11/28 College"
+    },
+    {
+      "id": "2026-11-29-nfl",
+      "date": "2026-11-29",
+      "league": "nfl",
+      "label": "Sun 11/29 NFL",
+      "odds": "+1746",
+      "picks": {
+        "Drew": {
+          "result": "W",
+          "pick": "C. Mccaffrey Anytime TD"
+        },
+        "Pat": {
+          "result": "W",
+          "pick": "JSN Anytime TD"
+        },
+        "Sam": {
+          "result": "L",
+          "pick": "J. Chase Anytime TD"
+        },
+        "Tim": {
+          "result": "L",
+          "pick": "T. Lawrence Over 8.5 Rush"
+        },
+        "Tyler": {
+          "result": "L",
+          "pick": "J. Chase Over 92.5 Rec"
         }
       },
       "payout": 0
