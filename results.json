@@ -917,23 +917,23 @@
       "odds": "+2183",
       "picks": {
         "Drew": {
-          "result": "P",
+          "result": "L",
           "pick": "Wake Forest/Duke Over 55.5"
         },
         "Pat": {
-          "result": "P",
+          "result": "L",
           "pick": "Michigan OSU Under 36.5"
         },
         "Sam": {
-          "result": "P",
+          "result": "L",
           "pick": "Virginia Tech -2.5"
         },
         "Tim": {
-          "result": "P",
+          "result": "W",
           "pick": "Tennessee-13.5"
         },
         "Tyler": {
-          "result": "P",
+          "result": "W",
           "pick": "Boise/Colorado State Over 74.5"
         }
       },
