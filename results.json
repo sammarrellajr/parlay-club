@@ -943,8 +943,6 @@
       "id": "2026-11-29-nfl",
       "date": "2026-11-29",
       "league": "nfl",
-      "label": "Sun 11/29 NFL",
-      "odds": "+1746",
       "picks": {
         "Drew": {
           "result": "W",
@@ -965,6 +963,38 @@
         "Tyler": {
           "result": "L",
           "pick": "J. Chase Over 92.5 Rec"
+        }
+      },
+      "odds": "+1746",
+      "payout": 0,
+      "label": "Sun 11/29 NFL"
+    },
+    {
+      "id": "2026-12-04-cfb",
+      "date": "2026-12-04",
+      "league": "cfb",
+      "label": "Fri 12/4 College",
+      "odds": "+1973",
+      "picks": {
+        "Drew": {
+          "result": "P",
+          "pick": "New Mexico/ Ndsu Over 37.5"
+        },
+        "Pat": {
+          "result": "P",
+          "pick": "Utah/Texas Tech Over 60.5"
+        },
+        "Sam": {
+          "result": "P",
+          "pick": "Utah -1.5"
+        },
+        "Tim": {
+          "result": "P",
+          "pick": "Boise Stat -17.5"
+        },
+        "Tyler": {
+          "result": "P",
+          "pick": "Over SDSU/Boise St."
         }
       },
       "payout": 0
