@@ -977,24 +977,24 @@
       "odds": "+1973",
       "picks": {
         "Drew": {
-          "result": "P",
+          "result": "W",
           "pick": "New Mexico/ Ndsu Over 37.5"
         },
         "Pat": {
-          "result": "P",
+          "result": "W",
           "pick": "Utah/Texas Tech Over 60.5"
         },
         "Sam": {
-          "result": "P",
+          "result": "L",
           "pick": "Utah -1.5"
         },
         "Tim": {
-          "result": "P",
+          "result": "W",
           "pick": "Boise Stat -17.5"
         },
         "Tyler": {
-          "result": "P",
-          "pick": "Over SDSU/Boise St."
+          "result": "L",
+          "pick": "Over SDSU/Boise St. 55.5"
         }
       },
       "payout": 0
