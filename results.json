@@ -1003,8 +1003,6 @@
       "id": "2026-12-05-cfb",
       "date": "2026-12-05",
       "league": "cfb",
-      "label": "Sat 12/5 College",
-      "odds": "+2109",
       "picks": {
         "Drew": {
           "result": "W",
@@ -1025,6 +1023,38 @@
         "Tyler": {
           "result": "L",
           "pick": "Toledo/Buffalo Over 48.5"
+        }
+      },
+      "odds": "+2109",
+      "payout": 0,
+      "label": "Sat 12/5 College"
+    },
+    {
+      "id": "2026-12-06-nfl",
+      "date": "2026-12-06",
+      "league": "nfl",
+      "label": "Sun 12/6 NFL",
+      "odds": "+1939",
+      "picks": {
+        "Drew": {
+          "result": "P",
+          "pick": "Bengals Browns Under 40.5"
+        },
+        "Pat": {
+          "result": "P",
+          "pick": "J. Jacobs Anytime TD"
+        },
+        "Sam": {
+          "result": "P",
+          "pick": "J.Jefferson Over 6.5"
+        },
+        "Tim": {
+          "result": "P",
+          "pick": "Lions -6.5"
+        },
+        "Tyler": {
+          "result": "P",
+          "pick": "J. Coleman Over 100.5 Rush + Rec"
         }
       },
       "payout": 0
