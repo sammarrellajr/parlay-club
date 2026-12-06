@@ -1007,7 +1007,7 @@
       "odds": "+2109",
       "picks": {
         "Drew": {
-          "result": "P",
+          "result": "W",
           "pick": "Georgia -7.5"
         },
         "Pat": {
@@ -1023,7 +1023,7 @@
           "pick": "Indiana-13.5"
         },
         "Tyler": {
-          "result": "P",
+          "result": "L",
           "pick": "Toledo/Buffalo Over 48.5"
         }
       },
