@@ -973,8 +973,6 @@
       "id": "2026-12-04-cfb",
       "date": "2026-12-04",
       "league": "cfb",
-      "label": "Fri 12/4 College",
-      "odds": "+1973",
       "picks": {
         "Drew": {
           "result": "W",
@@ -995,6 +993,38 @@
         "Tyler": {
           "result": "L",
           "pick": "Over SDSU/Boise St. 55.5"
+        }
+      },
+      "odds": "+1973",
+      "payout": 0,
+      "label": "Fri 12/4 College"
+    },
+    {
+      "id": "2026-12-05-cfb",
+      "date": "2026-12-05",
+      "league": "cfb",
+      "label": "Sat 12/5 College",
+      "odds": "+2109",
+      "picks": {
+        "Drew": {
+          "result": "P",
+          "pick": "Georgia -7.5"
+        },
+        "Pat": {
+          "result": "W",
+          "pick": "North Texas +4.5"
+        },
+        "Sam": {
+          "result": "L",
+          "pick": "Miami -3"
+        },
+        "Tim": {
+          "result": "L",
+          "pick": "Indiana-13.5"
+        },
+        "Tyler": {
+          "result": "P",
+          "pick": "Toledo/Buffalo Over 48.5"
         }
       },
       "payout": 0
