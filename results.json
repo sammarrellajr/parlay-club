@@ -1033,8 +1033,6 @@
       "id": "2026-12-06-nfl",
       "date": "2026-12-06",
       "league": "nfl",
-      "label": "Sun 12/6 NFL",
-      "odds": "+1939",
       "picks": {
         "Drew": {
           "result": "W",
@@ -1055,6 +1053,38 @@
         "Tyler": {
           "result": "L",
           "pick": "J. Coleman Over 100.5 Rush + Rec"
+        }
+      },
+      "odds": "+1939",
+      "payout": 0,
+      "label": "Sun 12/6 NFL"
+    },
+    {
+      "id": "2026-12-14-nfl",
+      "date": "2026-12-14",
+      "league": "nfl",
+      "label": "Mon 12/14 NFL",
+      "odds": "+3209",
+      "picks": {
+        "Drew": {
+          "result": "L",
+          "pick": "Brock Bowers Anytime TD"
+        },
+        "Pat": {
+          "result": "W",
+          "pick": "Amon Ra St Brown Anytime TD"
+        },
+        "Sam": {
+          "result": "W",
+          "pick": "C. Hubbard Over 84.5 Rush"
+        },
+        "Tim": {
+          "result": "W",
+          "pick": "R. Odunze 60+ receiving yards."
+        },
+        "Tyler": {
+          "result": "W",
+          "pick": "J Cook Over 107.5 Rush + Rec"
         }
       },
       "payout": 0
