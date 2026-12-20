@@ -1063,8 +1063,6 @@
       "id": "2026-12-14-nfl",
       "date": "2026-12-14",
       "league": "nfl",
-      "label": "Mon 12/14 NFL",
-      "odds": "+3209",
       "picks": {
         "Drew": {
           "result": "L",
@@ -1085,6 +1083,38 @@
         "Tyler": {
           "result": "W",
           "pick": "J Cook Over 107.5 Rush + Rec"
+        }
+      },
+      "odds": "+3209",
+      "payout": 0,
+      "label": "Mon 12/14 NFL"
+    },
+    {
+      "id": "2026-12-19-cfb",
+      "date": "2026-12-19",
+      "league": "cfb",
+      "label": "Sat 12/19 College",
+      "odds": "+2282",
+      "picks": {
+        "Drew": {
+          "result": "L",
+          "pick": "Indiana ML"
+        },
+        "Pat": {
+          "result": "W",
+          "pick": "Miami/TTU Over 63.5"
+        },
+        "Sam": {
+          "result": "L",
+          "pick": "Miami -7.5"
+        },
+        "Tim": {
+          "result": "L",
+          "pick": "BYU/Indiana Under 43.5"
+        },
+        "Tyler": {
+          "result": "L",
+          "pick": "Boise State +17.5"
         }
       },
       "payout": 0
