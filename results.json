@@ -1093,8 +1093,6 @@
       "id": "2026-12-19-cfb",
       "date": "2026-12-19",
       "league": "cfb",
-      "label": "Sat 12/19 College",
-      "odds": "+2282",
       "picks": {
         "Drew": {
           "result": "L",
@@ -1115,6 +1113,38 @@
         "Tyler": {
           "result": "L",
           "pick": "Boise State +17.5"
+        }
+      },
+      "odds": "+2282",
+      "payout": 0,
+      "label": "Sat 12/19 College"
+    },
+    {
+      "id": "2026-12-20-nfl",
+      "date": "2026-12-20",
+      "league": "nfl",
+      "label": "Sun 12/20 NFL",
+      "odds": "+2184",
+      "picks": {
+        "Drew": {
+          "result": "P",
+          "pick": "J. Taylor Over 72.5 Rush"
+        },
+        "Pat": {
+          "result": "P",
+          "pick": "T. Higgins Anytime TD"
+        },
+        "Sam": {
+          "result": "P",
+          "pick": "C. Watson Anytime TD"
+        },
+        "Tim": {
+          "result": "P",
+          "pick": "E. Egbuka Over 43.5 Rec"
+        },
+        "Tyler": {
+          "result": "P",
+          "pick": "B. Corum Over 117.5 Rush + Rec"
         }
       },
       "payout": 0
