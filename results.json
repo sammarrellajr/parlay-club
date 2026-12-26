@@ -1127,23 +1127,23 @@
       "odds": "+2184",
       "picks": {
         "Drew": {
-          "result": "P",
+          "result": "L",
           "pick": "J. Taylor Over 72.5 Rush"
         },
         "Pat": {
-          "result": "P",
+          "result": "W",
           "pick": "T. Higgins Anytime TD"
         },
         "Sam": {
-          "result": "P",
+          "result": "W",
           "pick": "C. Watson Anytime TD"
         },
         "Tim": {
-          "result": "P",
+          "result": "L",
           "pick": "E. Egbuka Over 43.5 Rec"
         },
         "Tyler": {
-          "result": "P",
+          "result": "W",
           "pick": "B. Corum Over 117.5 Rush + Rec"
         }
       },
